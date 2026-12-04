@@ -26,6 +26,8 @@ As part of Creating Big Data Systems Course Project
 
 > Edit .env file and include a long password of your choice
 
+> **Optional Database UI (starts automatically):** open `http://localhost:8080` (System: `PostgreSQL`, Server: `postgres`, using the username/password/DB from `.env`) to browse the tables.
+
 ---
 
 # Proposal
